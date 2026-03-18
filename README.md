@@ -2,6 +2,8 @@
 
 A Model Context Protocol (MCP) server that empowers LLMs to search across specific social media platforms using the industry's best search engines.
 
+[![Social Search MCP server](https://glama.ai/mcp/servers/shubhamekapure/social-search-mcp/badges/card.svg)](https://glama.ai/mcp/servers/shubhamekapure/social-search-mcp)
+
 ## Overview
 This server provides a `search_social` tool that accepts a query and an optional list of platforms (facebook, reddit, linkedin, etc.). It filters results exclusively to those domains and returns them directly to the LLM context.
 
